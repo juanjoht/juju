@@ -1,0 +1,15 @@
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.csproj.AssemblyReference.cache
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.AssemblyInfoInputs.cache
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.AssemblyInfo.cs
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.csproj.CoreCompileInputs.cache
+C:\Projects\ProjectAPI\ProjectAPI\Business\bin\Debug\net8.0\Business.deps.json
+C:\Projects\ProjectAPI\ProjectAPI\Business\bin\Debug\net8.0\Business.dll
+C:\Projects\ProjectAPI\ProjectAPI\Business\bin\Debug\net8.0\Business.pdb
+C:\Projects\ProjectAPI\ProjectAPI\Business\bin\Debug\net8.0\DataAccess.dll
+C:\Projects\ProjectAPI\ProjectAPI\Business\bin\Debug\net8.0\DataAccess.pdb
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.csproj.Up2Date
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.dll
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\refint\Business.dll
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\Business.pdb
+C:\Projects\ProjectAPI\ProjectAPI\Business\obj\Debug\net8.0\ref\Business.dll

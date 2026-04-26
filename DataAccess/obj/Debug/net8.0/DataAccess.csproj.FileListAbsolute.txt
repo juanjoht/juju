@@ -1,0 +1,14 @@
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\bin\Debug\net8.0\DataAccess.deps.json
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\bin\Debug\net8.0\DataAccess.runtimeconfig.json
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\bin\Debug\net8.0\DataAccess.dll
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\bin\Debug\net8.0\DataAccess.pdb
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.csproj.AssemblyReference.cache
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.AssemblyInfoInputs.cache
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.AssemblyInfo.cs
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.csproj.CoreCompileInputs.cache
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.dll
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\refint\DataAccess.dll
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.pdb
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\DataAccess.genruntimeconfig.cache
+C:\Projects\ProjectAPI\ProjectAPI\DataAccess\obj\Debug\net8.0\ref\DataAccess.dll

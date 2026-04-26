@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\ProjectAPI\\ProjectAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\projects\\projectapi\\projectapi\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\projects\\projectapi\\projectapi\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D6D4D8A-3712-4A83-8A81-118588C4EBA3}|Tests\\Tests.csproj|c:\\projects\\projectapi\\projectapi\\tests\\customerservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D6D4D8A-3712-4A83-8A81-118588C4EBA3}|Tests\\Tests.csproj|solutionrelative:tests\\customerservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\validators\\customervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\validators\\customervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|c:\\projects\\projectapi\\projectapi\\dataaccess\\ibasemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\ibasemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|c:\\projects\\projectapi\\projectapi\\dataaccess\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\basemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\validators\\postvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\validators\\postvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D6D4D8A-3712-4A83-8A81-118588C4EBA3}|Tests\\Tests.csproj|c:\\projects\\projectapi\\projectapi\\tests\\postservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D6D4D8A-3712-4A83-8A81-118588C4EBA3}|Tests\\Tests.csproj|solutionrelative:tests\\postservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\projects\\projectapi\\projectapi\\api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\projects\\projectapi\\projectapi\\api\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\services\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\services\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\interfaces\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177A1E25-6862-4408-9C9E-9D32EE8E9849}|Solution Items{177A1E25-6862-4408-9C9E-9D32EE8E9849}|C:\\Projects\\ProjectAPI\\ProjectAPI\\Instructions.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{177A1E25-6862-4408-9C9E-9D32EE8E9849}|Solution Items{177A1E25-6862-4408-9C9E-9D32EE8E9849}|solutionrelative:Instructions.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|c:\\projects\\projectapi\\projectapi\\business\\interfaces\\ipostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3090A4AE-0A41-44D5-B833-E3AA5560C3C6}|Business\\Business.csproj|solutionrelative:business\\interfaces\\ipostservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|c:\\projects\\projectapi\\projectapi\\api\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5687200-0782-41ED-818A-CEBB9DA729A9}|API\\API.csproj|solutionrelative:api\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|c:\\projects\\projectapi\\projectapi\\dataaccess\\data\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\data\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|c:\\projects\\projectapi\\projectapi\\dataaccess\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|c:\\projects\\projectapi\\projectapi\\dataaccess\\data\\jujutestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A23F7C5-E3AE-4248-839F-03659C49A2A4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\data\\jujutestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerValidator.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Validators\\CustomerValidator.cs",
+              "RelativeDocumentMoniker": "Business\\Validators\\CustomerValidator.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Validators\\CustomerValidator.cs",
+              "RelativeToolTip": "Business\\Validators\\CustomerValidator.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABkAAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T15:55:44.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "API\\Controllers\\CustomerController.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwDAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T15:43:39.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "Business\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "Business\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T19:30:17.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Controllers\\PostController.cs",
+              "RelativeToolTip": "API\\Controllers\\PostController.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAA9wCEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:07:42.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PostServiceTests.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Tests\\PostServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\PostServiceTests.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Tests\\PostServiceTests.cs",
+              "RelativeToolTip": "Tests\\PostServiceTests.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAA5wDYAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T12:01:26.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAewFEAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T15:29:20.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaseModel.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\BaseModel.cs",
+              "RelativeDocumentMoniker": "DataAccess\\BaseModel.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\BaseModel.cs",
+              "RelativeToolTip": "DataAccess\\BaseModel.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAADgv04AAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T15:49:44.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerServiceTests.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Tests\\CustomerServiceTests.cs",
+              "RelativeDocumentMoniker": "Tests\\CustomerServiceTests.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Tests\\CustomerServiceTests.cs",
+              "RelativeToolTip": "Tests\\CustomerServiceTests.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAAAFYAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T13:09:40.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T15:30:52.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PostService.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Services\\PostService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\PostService.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Services\\PostService.cs",
+              "RelativeToolTip": "Business\\Services\\PostService.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowDQAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:21:15.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PostValidator.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Validators\\PostValidator.cs",
+              "RelativeDocumentMoniker": "Business\\Validators\\PostValidator.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Validators\\PostValidator.cs",
+              "RelativeToolTip": "Business\\Validators\\PostValidator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:16:02.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Services\\CustomerService.cs",
+              "RelativeToolTip": "Business\\Services\\CustomerService.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAUwCIAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T19:27:55.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBaseModel.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\IBaseModel.cs",
+              "RelativeDocumentMoniker": "DataAccess\\IBaseModel.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\IBaseModel.cs",
+              "RelativeToolTip": "DataAccess\\IBaseModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T21:05:53.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IBaseService.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Interfaces\\IBaseService.cs",
+              "RelativeDocumentMoniker": "Business\\Interfaces\\IBaseService.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Interfaces\\IBaseService.cs",
+              "RelativeToolTip": "Business\\Interfaces\\IBaseService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwA8AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T19:23:48.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Services\\BaseService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\BaseService.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Services\\BaseService.cs",
+              "RelativeToolTip": "Business\\Services\\BaseService.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAD4vykAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T16:16:01.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPostService.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Interfaces\\IPostService.cs",
+              "RelativeDocumentMoniker": "Business\\Interfaces\\IPostService.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Business\\Interfaces\\IPostService.cs",
+              "RelativeToolTip": "Business\\Interfaces\\IPostService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T19:44:21.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Instructions.txt",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Instructions.txt",
+              "RelativeDocumentMoniker": "Instructions.txt",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\Instructions.txt",
+              "RelativeToolTip": "Instructions.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-25T18:05:10.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\Data\\Customer.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Data\\Customer.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\Data\\Customer.cs",
+              "RelativeToolTip": "DataAccess\\Data\\Customer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T15:51:15.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "API\\Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\API\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "API\\Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAA9wEUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T20:48:12.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\Data\\Post.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Data\\Post.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\Data\\Post.cs",
+              "RelativeToolTip": "DataAccess\\Data\\Post.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAcAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:29:26.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JujuTestContext.cs",
+              "DocumentMoniker": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\Data\\JujuTestContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Data\\JujuTestContext.cs",
+              "ToolTip": "C:\\Projects\\ProjectAPI\\ProjectAPI\\DataAccess\\Data\\JujuTestContext.cs",
+              "RelativeToolTip": "DataAccess\\Data\\JujuTestContext.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T15:58:11.362Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
